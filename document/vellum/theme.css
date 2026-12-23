@@ -121,8 +121,9 @@
      use the same typewriter-first family for Latin and Ming fallback for CJK. */
   --font-mono: "Vellum Special Elite", "Vellum Mincho",
     "Huiwen-MinchoGBK", "Noto Serif CJK SC", "Source Han Serif SC", serif;
-  --font-math: "KaTeX_Main", "Latin Modern Math", "Vellum Mincho",
-    "Huiwen-MinchoGBK", "Noto Serif CJK SC", serif;
+  /* Leave --font-math unset: MathJax's bundled SVG TeX fonts are the
+     default, while naming an unbundled text face here forces CHTML onto a
+     fallback font with broken math spacing. */
   --doc-font-size: 1.04em;
   --doc-line-height: 1.8;
 

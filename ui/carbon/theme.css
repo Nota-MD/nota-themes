@@ -316,7 +316,6 @@
 }
 
 [data-ui-style="carbon"] .tab {
-  min-width: 128px;
   height: 100%;
   border-right: 1px solid var(--bg);
   background: var(--bg-subtle);
