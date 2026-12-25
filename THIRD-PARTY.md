@@ -548,3 +548,37 @@ IBM 对 Nota 的赞助、认证或官方关联。
 Carbon 图标逐文件保存在 `ui/carbon/assets/icons-theme/`，Apache-2.0 全文与
 `SHA256SUMS` 同目录保存。字体文件与 OFL 全文保存在
 `ui/carbon/assets/fonts/`。这些资源只随外置主题包分发，不进入 Nota 核心安装包。
+
+## 15. Puppertino macOS 27 theme tokens
+
+`ui/macos/theme.css` adapts selected design tokens and CSS rule patterns from
+Puppertino 2.0 (`@codedgar/puppertino@2.0.0`). No JavaScript, component markup
+or full framework stylesheet is distributed with the theme package.
+
+| Item | Source | Version | License |
+|---|---|---|---|
+| Puppertino | [codedgar/Puppertino](https://github.com/codedgar/Puppertino) | 2.0.0 | MIT |
+
+```text
+MIT License
+
+Copyright (c) 2019 Edgar Pérez
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
